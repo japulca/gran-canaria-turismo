@@ -1,0 +1,174 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Usuario Card */
+.usuario-card {
+  padding: 1.5rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #2c4b6b, #1a3a52);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-info {
+  flex: 1;
+}
+
+.card-info h3 {
+  font-size: 1.25rem;
+  color: #2c4b6b;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-info p {
+  color: #666;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* Lugar Card */
+.lugar-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.lugar-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.card-image-placeholder {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+.lugar-descripcion {
+  color: #666 !important;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+}
+
+/* Card Actions */
+.card-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-action {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 100px;
+  justify-content: center;
+}
+
+.btn-action.view {
+  background: #28a745;
+  color: white;
+}
+
+.btn-action.view:hover {
+  background: #20873a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-action.edit {
+  background: #2c4b6b;
+  color: white;
+}
+
+.btn-action.edit:hover {
+  background: #1a3a52;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(44, 75, 107, 0.3);
+}
+
+.btn-action.delete {
+  background: #ae1c1c;
+  color: white;
+}
+
+.btn-action.delete:hover {
+  background: #8a1616;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(174, 28, 28, 0.3);
+}
+
+@media (max-width: 768px) {
+  .card-actions {
+    flex-direction: column;
+  }
+
+  .btn-action {
+    flex: none;
+    width: 100%;
+  }
+
+  .card-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
